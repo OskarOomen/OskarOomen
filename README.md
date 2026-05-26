@@ -1,26 +1,39 @@
 # 👋 Hi, I'm Oskar
 
-I'm a 19-year-old self-taught developer and student at UC Berkeley, pursuing to double major in Mathematics and Computer Science.
+I'm a UC Berkeley student pursuing a double major in Mathematics and Computer Science, with a primary interest in machine learning, statistical modeling, and intelligent systems.
 
-I've built across different domains — from web tools to full-stack apps — but my main interest lies in machine learning and its applications.
+I've worked across multiple domains — from ML research and computer vision to full-stack applications — with a focus on building technically rigorous systems and understanding machine learning from first principles.
 
 ### 🚀 Projects & Highlights
 
-- 🧠 Developed a convolutional neural network (CNN) to detect pneumonia in dogs from chest X-rays, accepted to two international science fairs:
-  - **Exporecerca Jove** (Spain)
-  - **Genius Olympiad** (USA)
-- 🧮 Created a custom math tutoring website and taught 3 long-term clients
+* 🧠 Developed a convolutional neural network (CNN) pipeline for detecting pneumonia in dogs from chest X-rays
+
+  * Accepted to **Exporecerca Jove** (Spain)
+  * Finalist at **Genius Olympiad** (USA)
+
+* 📄 Conducted NLP research on hallucination detection in large language models under PhD mentorship
+
+  * Contributed to **HalluTree**, an interpretable multi-hop reasoning framework
+  * Achieved state-of-the-art performance on the WiCE benchmark
+
+* 🤟 Built a real-time sign language recognition system using CNNs
+
+  * Trained on 80,000+ images across 140+ signs
+
+* 🧮 Founded a custom mathematics tutoring platform and taught long-term clients across the UK, US, and Ireland
 
 ### 🔬 Interests & Stack
 
-- Python (primary language)
-- ML frameworks: TensorFlow, Keras, scikit-learn
-- Backend: FastAPI, Flask
-- Cloud: Google Cloud Run, AWS (S3, DynamoDB)
+* **Languages:** Python, C++
+* **ML / AI:** PyTorch, TensorFlow, scikit-learn, NLP, CNNs, statistical modeling
+* **Backend:** FastAPI, Flask
+* **Cloud & Tools:** AWS, Google Cloud, Git, Linux
 
 ### 📌 Notes
 
-- Most of my current projects are private — happy to share upon request 
-- Focused on building maintainable code and understanding ML from the ground up
+* Most of my current projects are private or research-oriented — happy to share more upon request
+* Particularly interested in machine learning systems, interpretability, reasoning, and applied AI research
+* Focused on writing maintainable code and developing a strong mathematical foundation behind ML methods
 
 📬 Reach me at: [oskar_oomen@berkeley.edu](mailto:oskar_oomen@berkeley.edu) | [LinkedIn](https://www.linkedin.com/in/oskaroomen/)
+
