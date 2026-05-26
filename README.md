@@ -1,20 +1,19 @@
 # 👋 Hi, I'm Oskar
 
-I'm a UC Berkeley student pursuing a double major in Mathematics and Computer Science, with a primary interest in machine learning, statistical modeling, and intelligent systems.
+I'm a UC Berkeley student pursuing a double major in Mathematics and Computer Science, with a primary interest in machine learning and statistical modeling.
 
-I've worked across multiple domains — from ML research and computer vision to full-stack applications — with a focus on building technically rigorous systems and understanding machine learning from first principles.
+I've worked across multiple domains, from ML research and computer vision to full-stack applications, with a focus on building technically rigorous systems and understanding machine learning from first principles.
 
 ### 🚀 Projects & Highlights
+ *📄 Co-authored research accepted to the ACL Anthology through the New Frontiers in Summarization workshop
+
+   * Worked on hallucination detection in large language models under PhD mentorship
+   * Contributed to HalluTree, an interpretable multi-hop reasoning framework achieving state-of-the-art performance on the WiCE benchmark
 
 * 🧠 Developed a convolutional neural network (CNN) pipeline for detecting pneumonia in dogs from chest X-rays
 
   * Accepted to **Exporecerca Jove** (Spain)
   * Finalist at **Genius Olympiad** (USA)
-
-* 📄 Conducted NLP research on hallucination detection in large language models under PhD mentorship
-
-  * Contributed to **HalluTree**, an interpretable multi-hop reasoning framework
-  * Achieved state-of-the-art performance on the WiCE benchmark
 
 * 🤟 Built a real-time sign language recognition system using CNNs
 
