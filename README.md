@@ -5,10 +5,11 @@ I'm a UC Berkeley student pursuing a double major in Mathematics and Computer Sc
 I've worked across multiple domains, from ML research and computer vision to full-stack applications, with a focus on building technically rigorous systems and understanding machine learning from first principles.
 
 ### 🚀 Projects & Highlights
- *📄 Co-authored research accepted to the ACL Anthology through the New Frontiers in Summarization workshop
 
-   * Worked on hallucination detection in large language models under PhD mentorship
-   * Contributed to HalluTree, an interpretable multi-hop reasoning framework achieving state-of-the-art performance on the WiCE benchmark
+* 📄 Co-authored research accepted to the ACL Anthology through the *New Frontiers in Summarization* workshop
+
+  * Worked on hallucination detection in large language models under PhD mentorship
+  * Contributed to HalluTree, an interpretable multi-hop reasoning framework achieving state-of-the-art performance on the WiCE benchmark
 
 * 🧠 Developed a convolutional neural network (CNN) pipeline for detecting pneumonia in dogs from chest X-rays
 
