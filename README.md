@@ -10,8 +10,6 @@ Math + CS at UC Berkeley.
 
 **[Berkeley Course Graph](https://berkeley-course-graph.vercel.app)** — course-planning tool for Berkeley students: 692 courses parsed into a prerequisite graph (recursive descent parser → boolean expression trees), drag-and-drop semester planner with real-time prerequisite validation, 23-test suite in CI. TypeScript, Next.js, Turso. [Repo](https://github.com/OskarOomen/berkeley-course-graph)
 
-**[ttt](https://github.com/magmawolf8/ttt)** — team project on a robot arm that can play board games, built in a MuJoCo simulation. Python.
-
 Earlier work: CNN pipeline for pneumonia detection in canine X-rays (Exporecerca Jove; Genius Olympiad finalist); real-time sign-language recognition trained on 80k+ images across 140+ signs; founded a mathematics tutoring practice with long-term clients in the UK, US, and Ireland.
 
 ## Contact
